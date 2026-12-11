@@ -1,0 +1,6 @@
+==================================================
+ 🛡️  AUTOMATED INTEL ANALYSIS REPORT: destinybrigt@gmail.com
+ Generated: 2026-12-03 12:54:59
+==================================================
+
+[2026-12-03 12:54:59] [EMAIL_RECON] Domain: gmail.com | Disposable: False | MX: gmail-smtp-in.l.google.com, alt1.gmail-smtp-in.l.google.com

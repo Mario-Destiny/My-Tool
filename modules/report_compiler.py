@@ -1,3 +1,4 @@
+# modules/report_compiler.py
 import os
 from datetime import datetime
 
@@ -24,6 +25,7 @@ def compile_final_report(target_value):
         mx_records = []
         spf_records = []
         subdomains = []
+        open_ports = []         # <-- NEW INSTANCE MATRIX MAPPED
         other_footprints = []
         
         # Parse the raw background logs into clean categorical matrices
@@ -42,6 +44,8 @@ def compile_final_report(target_value):
                         spf_records.append(finding)
                     elif module_tag == "DOMAIN_SUB":
                         subdomains.append((timestamp, finding))
+                    elif module_tag == "TARGET_PORTS":  # <-- NEW EXTRACTION ROUTE
+                        open_ports.append((timestamp, finding))
                     else:
                         other_footprints.append((timestamp, module_tag, finding))
                 except Exception:
@@ -81,7 +85,16 @@ def compile_final_report(target_value):
                 md_content.append(f"| {ts} | {sub} |")
             md_content.append("\n")
 
-        # Section 4: General Footprints (Usernames, IP locations, etc.)
+        # Section 4: Live Open Network Service Ports (NEW PRISTINE BLOCK STRUCTURE)
+        if open_ports:
+            md_content.append("## 📡 OPEN NETWORK SERVICE PORTS MAP\n")
+            md_content.append("| Observation Timestamp | Validated Active Endpoint Infrastructure Service |")
+            md_content.append("| :--- | :--- |")
+            for ts, port_data in open_ports:
+                md_content.append(f"| {ts} | `{port_data}` |")
+            md_content.append("\n")
+
+        # Section 5: General Footprints (Usernames, IP locations, etc.)
         if other_footprints:
             md_content.append("## 🔎 ADDITIONAL DIGITAL FOOTPRINTS MAPPED\n")
             md_content.append("| Timestamp | Vector Category | Discovered Target Footprint Anchor |")

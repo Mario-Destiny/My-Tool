@@ -1,134 +1,138 @@
-from modules.report_compiler import compile_final_report
+# main.py
 import os
 import sys
+from modules.delivery_hub import run_delivery_hub_menu
+from modules.wifi_auditor import run_wifi_auditor
+from modules.port_auditor import run_port_auditor
+from modules.compliance_shield import run_compliance_shield
+from modules.account_auditor import run_account_auditor
 from modules.dns_recon import run_dns_recon
-from modules.email_recon import run_email_recon
-from modules.ip_intel import run_ip_intel
 from modules.username_recon import run_username_recon
+from modules.email_recon import run_email_recon
+from modules.email_analyzer import run_email_analyzer
 
-# Global Session Dictionary to store targets across modules
-SESSION = {
+# Centralized global session context configuration registry
+SESSION_CONTEXT = {
     "target_domain": None,
-    "target_email": None,
-    "target_ip": None,
-    "target_username": None,
-    "verbose": False
+    "active_logs_directory": "logs/",
+    "verbose_debug": False
 }
 
 def clear():
     os.system('cls' if os.name == 'nt' else 'clear')
 
-def set_target_menu():
+def print_banner():
+    print("\033[95m" + r"""
+ ┌──────────────────────────────────────────────┐
+ │    ⚡ SHIELD-OPERATOR CENTRAL DEFENSIVE HUB   │
+ └──────────────────────────────────────────────┘
+    """ + "\033[0m")
+
+def run_passive_osint_menu():
+    """Sub-menu for Passive Intelligence Gathering Modules."""
     while True:
         clear()
-        print("\033[94m┌────────────────────────────────────────┐\033[0m")
-        print("\033[94m│         🎯 CONFIGURE TARGETS           │\033[0m")
-        print("\033[94m└────────────────────────────────────────┘\033[0m")
-        print(f"  [1] Target Domain :  \033[92m{SESSION['target_domain'] or 'Not Set'}\033[0m")
-        print(f"  [2] Target Email  :  \033[92m{SESSION['target_email'] or 'Not Set'}\033[0m")
-        print(f"  [3] Target Host IP:  \033[92m{SESSION['target_ip'] or 'Not Set'}\033[0m")
-        print(f"  [4] Target Username: \033[92m{SESSION['target_username'] or 'Not Set'}\033[0m")
-        print("  [5] Back to Main Menu")
-        
-        try:
-            choice = input("\n\033[96m{Mãἅ⊰}\033[0m osint(target)> ").strip()
-            if choice == "1":
-                SESSION['target_domain'] = input("Enter target domain (e.g., target.com): ").strip()
-            elif choice == "2":
-                SESSION['target_email'] = input("Enter target email (e.g., admin@target.com): ").strip()
-            elif choice == "3":
-                SESSION['target_ip'] = input("Enter target IP (e.g., 8.8.8.8): ").strip()
-            elif choice == "4":
-                SESSION['target_username'] = input("Enter target username handle: ").strip()
-            elif choice in ["5", "back"]:
-                break
-        except KeyboardInterrupt:
+        print("\033[94m" + r"""
+ ┌──────────────────────────────────────────────┐
+ │    🛰️  PASSIVE INTELLIGENCE GATHERING SUITE   │
+ └──────────────────────────────────────────────┘
+        """ + "\033[0m")
+        current_target = SESSION_CONTEXT["target_domain"] or "NOT CONFIGURED"
+        print(f" [🎯] ACTIVE DOMAIN CONTEXT: \033[93m{current_target}\033[0m\n")
+
+        print(" [1] Deep Email Recon Engine (Apps, Gaming, Age & MX) \033[92m[UPGRADED]\033[0m")
+        print(" [2] Username Social Footprint Hunter")
+        print(" [3] Domain DNS & Infrastructure Recon")
+        print(" [4] Domain Email Pattern Analyzer")
+        print(" [0] Return to Master Hub")
+
+        sub_choice = input("\n\033[94m{OSINT}⊰\033[0m recon-suite> ").strip()
+
+        if sub_choice == "1":
+            run_email_recon()
+            input("\nPress Enter to return to OSINT Suite...")
+        elif sub_choice == "2":
+            username = input("\nEnter target username handle: ").strip()
+            if username:
+                run_username_recon(username)
+            input("\nPress Enter to return to OSINT Suite...")
+        elif sub_choice == "3":
+            domain = SESSION_CONTEXT["target_domain"] or input("\nEnter target domain (e.g., example.com): ").strip()
+            if domain:
+                run_dns_recon(domain)
+            input("\nPress Enter to return to OSINT Suite...")
+        elif sub_choice == "4":
+            domain = SESSION_CONTEXT["target_domain"] or input("\nEnter target domain (e.g., example.com): ").strip()
+            if domain:
+                run_email_analyzer(domain)
+            input("\nPress Enter to return to OSINT Suite...")
+        elif sub_choice in ["0", "back", "exit"]:
             break
-def run_modules_menu():
+        else:
+            print("\033[91m[-] Invalid selection. Try again.\033[0m")
+            input("\nPress Enter to continue...")
+
+def run_main_hub():
+    """Primary orchestration router loop for the defensive utility framework."""
     while True:
         clear()
-        print("\033[91m┌────────────────────────────────────────┐\033[0m")
-        print("\033[91m│         🛡️  OSINT TARGET MODULES        │\033[0m")
-        print("\033[91m└────────────────────────────────────────┘\033[0m")
-        print(f"  Active Domain:   \033[93m{SESSION['target_domain'] or 'NONE'}\033[0m")
-        print(f"  Active Email :   \033[93m{SESSION['target_email'] or 'NONE'}\033[0m")
-        print(f"  Active Host IP:  \033[93m{SESSION['target_ip'] or 'NONE'}\033[0m")
-        print(f"  Active Username: \033[93m{SESSION['target_username'] or 'NONE'}\033[0m\n")
-        print(" Run DNS Subdomain Enumeration")
-        print(" Run Email Breach Check")
-        print(" Run IP Intelligence Location Scan")
-        print(" Run Username Social Fingerprint Finder")
-        print(" Compile Final Executive Intel Report")  # <-- NEW SELECTION 5
-        print(" Back to Main Menu")                   # <-- MOVED TO 6
-        
-        try:
-            choice = input("\n\033[96m{Mãἅ⊰}\033[0m osint(modules)> ").strip()
-            if choice == "1":
-                if not SESSION['target_domain']:
-                    input("\n\033[91m[!] Error: Set a target domain first.\033[0m Press Enter...")
-                    continue
-                run_dns_recon(SESSION['target_domain'])
-                input("\nPress Enter to return to modules menu...")
-                
-            elif choice == "2":
-                if not SESSION['target_email']:
-                    input("\n\033[91m[!] Error: Set a target email first.\033[0m Press Enter...")
-                    continue
-                run_email_recon(SESSION['target_email'])
-                input("\nPress Enter to return to modules menu...")
+        print_banner()
 
-            elif choice == "3":
-                if not SESSION['target_ip']:
-                    input("\n\033[91m[!] Error: Set a target IP first.\033[0m Press Enter...")
-                    continue
-                run_ip_intel(SESSION['target_ip'])
-                input("\nPress Enter to return to modules menu...")
+        current_target = SESSION_CONTEXT["target_domain"] or "NOT CONFIGURED"
+        print(f" [⚙️] SYSTEM STATUS: ACTIVE  │  [🎯] TARGET DOMAIN: \033[93m{current_target}\033[0m\n")
 
-            elif choice == "4":
-                if not SESSION['target_username']:
-                    input("\n\033[91m[!] Error: Set a target username handle first.\033[0m Press Enter...")
-                    continue
-                run_username_recon(SESSION['target_username'])
-                input("\nPress Enter to return to modules menu...")
+        print(" [1] Initialize Global Domain Target Variable")
+        print(" [2] Launch Passive Intelligence Gathering Suites \033[92m[ACTIVE]\033[0m")
+        print(" [3] Enter Advanced Deployment & Delivery Hub")
+        print(" [4] Run Stored Wi-Fi Profile Security Auditor")
+        print(" [5] Run Network Socket & Service Auditor")
+        print(" [6] Run Anti-Malware Compliance Shield")
+        print(" [7] Run System Integrity & Account Auditor")
+        print(" [8] Safe Terminal Exit & Session Dismantle")
 
-            elif choice == "5": # <-- NEW LOGIC ROUTE FOR COMPILER
-                # Prioritize compiling whatever active target handle you just ran scans on
-                active_target = SESSION['target_username'] or SESSION['target_domain'] or SESSION['target_ip'] or SESSION['target_email']
-                if not active_target:
-                    input("\n\033[91m[!] Error: Run a scan module to generate tracking context first.\033[0m Press Enter...")
-                    continue
-                compile_final_report(active_target)
-                input("\nPress Enter to return to modules menu...")
+        choice = input("\n\033[95m{Hub}⊰\033[0m master-root> ").strip()
 
-            elif choice in ["6", "back"]:
-                break
-        except KeyboardInterrupt:
-            break
+        if choice == "1":
+            domain = input("\nEnter target evaluation domain (e.g., corporate.com): ").strip()
+            domain = domain.replace("https://", "").replace("http://", "").split("/")[0]
+            if domain:
+                SESSION_CONTEXT["target_domain"] = domain
+                print(f"\033[92m[+] Target session variable updated successfully to: {domain}\033[0m")
+            else:
+                print("\033[91m[-] Error: Invalid input parameter string matching.\033[0m")
+            input("\nPress Enter to return to Hub...")
 
+        elif choice == "2":
+            run_passive_osint_menu()
 
-def main():
-    while True:
-        clear()
-        print("""\033[95m
- ═════════════════════════════════════════════
-    SET-Style OSINT Command Line Framework
- ═════════════════════════════════════════════\033[0m
-  [1] Configure Target Context
-  [2] Select and Execute Modules
-  [3] Exit Framework
- ═════════════════════════════════════════════""")
-        try:
-            choice = input("\033[96m{Mãἅ⊰}\033[0m osint> ").strip()
-            if choice == "1":
-                set_target_menu()
-            elif choice == "2":
-                run_modules_menu()
-            elif choice == "3":
-                print("\n\033[93m[!] Shutting down environment. Goodbye!\033[0m")
-                sys.exit(0)
-        except KeyboardInterrupt:
-            print("\n\n\033[91m[!] Out of Bounds. Use Menu Option 3 to safely exit.\033[0m")
-            input("Press Enter to continue...")
+        elif choice == "3":
+            run_delivery_hub_menu(SESSION_CONTEXT)
+
+        elif choice == "4":
+            run_wifi_auditor()
+            input("\nPress Enter to return to Hub...")
+
+        elif choice == "5":
+            run_port_auditor()
+            input("\nPress Enter to return to Hub...")
+
+        elif choice == "6":
+            run_compliance_shield()
+            input("\nPress Enter to return to Hub...")
+
+        elif choice == "7":
+            run_account_auditor()
+            input("\nPress Enter to return to Hub...")
+
+        elif choice in ["8", "exit", "quit"]:
+            clear()
+            print("\033[93m[*] Flushing terminal memory space matrices... Safe shutdown complete.\033[0m")
+            sys.exit(0)
+        else:
+            print("\033[91m[-] Invalid option pointer selection. Try again.\033[0m")
+            input("\nPress Enter to continue...")
 
 if __name__ == "__main__":
-    main()
+    if not os.path.exists(SESSION_CONTEXT["active_logs_directory"]):
+        os.makedirs(SESSION_CONTEXT["active_logs_directory"])
+    run_main_hub()

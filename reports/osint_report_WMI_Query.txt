@@ -1,0 +1,7 @@
+==================================================
+ 🛡️  AUTOMATED INTEL ANALYSIS REPORT: WMI_Query
+ Generated: 2026-10-16 18:47:21
+==================================================
+
+[2026-10-16 18:47:21] [COMPLIANCE_SHIELD] Extracted dynamic provider array telemetry
+[2026-12-05 14:14:47] [COMPLIANCE_SHIELD] Extracted dynamic provider array telemetry

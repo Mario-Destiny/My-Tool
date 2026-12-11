@@ -1,0 +1,7 @@
+==================================================
+ 🛡️  AUTOMATED INTEL ANALYSIS REPORT: juspay.ng
+ Generated: 2026-10-11 18:33:06
+==================================================
+
+[2026-10-11 18:33:06] [TARGET_PORTS] Discovered Open Network Port Gateway: 80
+[2026-10-11 18:33:08] [TARGET_PORTS] Discovered Open Network Port Gateway: 443

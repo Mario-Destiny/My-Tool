@@ -1,0 +1,87 @@
+{
+  "Activision / Call of Duty (CODM)": {
+    "category": "Gaming",
+    "method": "GET",
+    "url": "https://activision.com{email}",
+    "referer": "https://activision.com",
+    "match_type": "text_contains",
+    "match_value": "INVALID",
+    "note": "Linked Activision/CODM account detected"
+  },
+  "Chess.com": {
+    "category": "Gaming",
+    "method": "GET",
+    "url": "https://chess.com{email}",
+    "referer": "https://chess.com",
+    "match_type": "json_key_false",
+    "match_value": "isEmailAvailable",
+    "note": "Registered Chess.com player profile"
+  },
+  "X (Twitter)": {
+    "category": "Social & Media",
+    "method": "GET",
+    "url": "https://x.com{email}",
+    "referer": "https://x.com",
+    "match_type": "json_key_true",
+    "match_value": "taken",
+    "note": "Email registered on X (Twitter)"
+  },
+  "Spotify": {
+    "category": "Social & Media",
+    "method": "GET",
+    "url": "https://spotify.com{email}",
+    "referer": "https://spotify.com",
+    "match_type": "json_status_code",
+    "match_value": 20,
+    "note": "Registered Spotify music account"
+  },
+  "Duolingo": {
+    "category": "Education & Apps",
+    "method": "GET",
+    "url": "https://duolingo.com{email}",
+    "referer": "https://duolingo.com",
+    "match_type": "json_list_not_empty",
+    "match_value": "users",
+    "note": "Active Duolingo account"
+  },
+  "GitHub": {
+    "category": "Developer",
+    "method": "GET",
+    "url": "https://github.com{email}+in:email",
+    "referer": "https://github.com",
+    "match_type": "json_count_gt_zero",
+    "match_value": "total_count",
+    "note": "Public GitHub developer profile linked to email"
+  },
+  "WordPress / Gravatar": {
+    "category": "Web & Publishing",
+    "method": "GET",
+    "url": "https://wordpress.com{email}/auth-options",
+    "referer": "https://wordpress.com",
+    "match_type": "status_code",
+    "match_value": 200,
+    "not_found_status": 404,
+    "note": "WordPress.com / Jetpack / Gravatar ecosystem account"
+  },
+  "Imgur": {
+    "category": "Social & Media",
+    "method": "POST",
+    "url": "https://imgur.com",
+    "referer": "https://imgur.com",
+    "payload_key": "email",
+    "match_type": "json_key_false",
+    "match_value": "available",
+    "note": "Registered Imgur account"
+  },
+  "Adobe": {
+    "category": "Productivity",
+    "method": "POST_JSON",
+    "url": "https://adobe.com",
+    "referer": "https://adobe.com",
+    "payload_key": "username",
+    "match_type": "status_code",
+    "match_value": 200,
+    "not_found_status": 404,
+    "note": "Adobe Creative Cloud / ID registered"
+  }
+}

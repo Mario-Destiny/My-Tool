@@ -1,0 +1,107 @@
+==================================================
+ 🛡️  AUTOMATED INTEL ANALYSIS REPORT: tiktok.com
+ Generated: 2026-10-11 18:26:41
+==================================================
+
+[2026-10-11 18:26:41] [DOMAIN_MX] Mail Exchange Server Mapped: mx2.tiktok.com (Priority: 20)
+[2026-10-11 18:26:41] [DOMAIN_MX] Mail Exchange Server Mapped: mx1.tiktok.com (Priority: 10)
+[2026-10-11 18:26:41] [DOMAIN_MX] Mail Exchange Server Mapped: mx3.tiktok.com (Priority: 30)
+[2026-10-11 18:26:43] [DOMAIN_SPF] SPF Policy Discovered: "v=spf1 include:_spf.google.com include:mail.zendesk.com include:spf.bytedance.com include:mail.stibee.com -all"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "facebook-domain-verification=wo9l655kzm8rfqm1st3qe7gqduoqav"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "hubspot-developer-verification=YzdjZDc2ZDEtMDRmNS00MWQyLWJlNzUtY2Q4YmQyN2E0NDFl"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=spKY3sgLfx2ShlMQbs-jaGpfyhukOMBQ9fV_cR8yKII"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "_7sllfzryqu5thoyj9665cgevrcbi38m"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "facebook-domain-verification=iec6txjjw8r35xhq5swdem8tpa5mzw"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "mailru-verification: c0f4705a229bd0c6"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "_hvpbov9c2s6s8d9hj5w2njkjbpj35op"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=ot5hoJ0_9g-FO6j5YX6aoLZpNM7N0y988ua0zsCDr88"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=9aMOY6RF3QT8X2ACpo04BZ4CSdjPWxRJgncABZtHRYY"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=2ZTMDlDhN4fD3hIKVj_1LnDKhTvf4NVhT23o-edCEVw"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "verification-code-site-edm-va=GkLVdrouyEyNQGsN0X0W"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "MS=ms14857357"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "apple-domain-verification=hXgMRIDdysM4HJYw"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "klaviyo-site-verification=STK9xy"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "_f3zsp3jcr9843f36xnpbfib409nlhjt"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=6qNNoqXIzco_ObM8QE5IZfz2kLnLQkG-llKLL_HudVI"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=StaGWBpu1eRwm0dUSA-24OmzeXAqkQitecePeqLQ0fc"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "pinterest-site-verification=7d9fc044e28c4992dffda772e8ca2bdc"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "MS=ms80039204"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=UlwaFhsh7mBJzb0eTyZBibPg6HQ6doHO8-_tkmjBo4E"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=-pibSb_VhK-cZP1CQSaH7s43WbBkpzjhUwAgyc3YDH4"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=heUwjUSZGdrUk6gp54Bxe8zNWMepAUdI3eECZ7zzNuQ"
+[2026-10-11 18:26:43] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=QnvaGD5XrTYRjFwNxu7jtyXySnf1UqQ1akSCRnU0GJk"
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.218
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.78
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.89
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.74
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.217
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.77
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.210
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.211
+[2026-10-11 18:26:43] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.221
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: dev.tiktok.com ➔ IP: 209.127.230.3
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 23.32.248.10
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 23.32.248.22
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 23.32.248.34
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 23.32.248.23
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 23.32.248.31
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.34
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.23
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.22
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.31
+[2026-10-11 18:26:45] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.10
+[2026-10-11 18:56:21] [DOMAIN_MX] Mail Exchange Server Mapped: mx3.tiktok.com (Priority: 30)
+[2026-10-11 18:56:21] [DOMAIN_MX] Mail Exchange Server Mapped: mx2.tiktok.com (Priority: 20)
+[2026-10-11 18:56:21] [DOMAIN_MX] Mail Exchange Server Mapped: mx1.tiktok.com (Priority: 10)
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "facebook-domain-verification=iec6txjjw8r35xhq5swdem8tpa5mzw"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "pinterest-site-verification=7d9fc044e28c4992dffda772e8ca2bdc"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "apple-domain-verification=hXgMRIDdysM4HJYw"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "MS=ms80039204"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "_hvpbov9c2s6s8d9hj5w2njkjbpj35op"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=StaGWBpu1eRwm0dUSA-24OmzeXAqkQitecePeqLQ0fc"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "hubspot-developer-verification=YzdjZDc2ZDEtMDRmNS00MWQyLWJlNzUtY2Q4YmQyN2E0NDFl"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "_7sllfzryqu5thoyj9665cgevrcbi38m"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "verification-code-site-edm-va=GkLVdrouyEyNQGsN0X0W"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=heUwjUSZGdrUk6gp54Bxe8zNWMepAUdI3eECZ7zzNuQ"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=-pibSb_VhK-cZP1CQSaH7s43WbBkpzjhUwAgyc3YDH4"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=6qNNoqXIzco_ObM8QE5IZfz2kLnLQkG-llKLL_HudVI"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=spKY3sgLfx2ShlMQbs-jaGpfyhukOMBQ9fV_cR8yKII"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "facebook-domain-verification=wo9l655kzm8rfqm1st3qe7gqduoqav"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=9aMOY6RF3QT8X2ACpo04BZ4CSdjPWxRJgncABZtHRYY"
+[2026-10-11 18:56:23] [DOMAIN_SPF] SPF Policy Discovered: "v=spf1 include:_spf.google.com include:mail.zendesk.com include:spf.bytedance.com include:mail.stibee.com -all"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "klaviyo-site-verification=STK9xy"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "mailru-verification: c0f4705a229bd0c6"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=QnvaGD5XrTYRjFwNxu7jtyXySnf1UqQ1akSCRnU0GJk"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "MS=ms14857357"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=UlwaFhsh7mBJzb0eTyZBibPg6HQ6doHO8-_tkmjBo4E"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "_f3zsp3jcr9843f36xnpbfib409nlhjt"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=2ZTMDlDhN4fD3hIKVj_1LnDKhTvf4NVhT23o-edCEVw"
+[2026-10-11 18:56:23] [DOMAIN_TXT] Raw TXT Config: "google-site-verification=ot5hoJ0_9g-FO6j5YX6aoLZpNM7N0y988ua0zsCDr88"
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.84
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.215
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.220
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.69
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.76
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.82
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.90
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.83
+[2026-10-11 18:56:23] [DOMAIN_SUB] Active Subdomain Asset: www.tiktok.com ➔ IP: 184.27.140.80
+[2026-10-11 18:56:30] [DOMAIN_SUB] Active Subdomain Asset: dev.tiktok.com ➔ IP: 209.127.230.3
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.14
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.18
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.13
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.6
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.26
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.19
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.8
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.12
+[2026-10-11 18:56:31] [DOMAIN_SUB] Active Subdomain Asset: api.tiktok.com ➔ IP: 184.27.140.20
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.23
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.10
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.34
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.14
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.22
+[2026-10-11 18:56:32] [DOMAIN_SUB] Active Subdomain Asset: shop.tiktok.com ➔ IP: 23.32.248.31
+[2026-10-11 18:57:29] [TARGET_PORTS] Discovered Open Network Port Gateway: 80
+[2026-10-11 18:57:30] [TARGET_PORTS] Discovered Open Network Port Gateway: 443
+[2026-10-11 18:57:56] [MALTEGO_EXPORT] Generated relationship graph infrastructure schema: reports/MALTEGO_GRAPH_tiktok.com.json

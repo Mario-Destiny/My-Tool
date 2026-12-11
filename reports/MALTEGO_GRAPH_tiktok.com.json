@@ -1,0 +1,41 @@
+{
+    "graph_meta": {
+        "engine": "SET-Style OSINT Framework",
+        "export_version": "1.0",
+        "seed_entity": "tiktok.com"
+    },
+    "entities": [
+        {
+            "type": "maltego.Domain",
+            "value": "tiktok.com",
+            "weight": 100
+        },
+        {
+            "type": "maltego.IPv4Address",
+            "value": "184.27.140.14",
+            "weight": 90
+        },
+        {
+            "type": "maltego.EmailAddress",
+            "value": "Not Mapped",
+            "weight": 80
+        },
+        {
+            "type": "maltego.Phrase",
+            "value": "Not Mapped",
+            "label": "Target Username Handle"
+        }
+    ],
+    "relationships": [
+        {
+            "source": "maltego.Domain",
+            "target": "maltego.IPv4Address",
+            "link_type": "ResolvesTo"
+        },
+        {
+            "source": "maltego.Domain",
+            "target": "maltego.EmailAddress",
+            "link_type": "CorporateMailMX"
+        }
+    ]
+}
